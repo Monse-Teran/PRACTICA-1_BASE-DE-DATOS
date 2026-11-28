@@ -22,7 +22,7 @@ Sistema web de gestión y visualización de producciones audiovisuales (películ
      ```sql
      CREATE DATABASE practica3_db;
      ```
-   - Ejecuta el script `querys_proyecto_Final__DB_2.sql` dentro de `practica3_db` .
+   - Ejecuta el script `data.sql` dentro de `practica3_db` .
 
 3. **Iniciar el servidor local:**
    ```bash
