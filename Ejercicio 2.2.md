@@ -26,7 +26,7 @@ LEFT JOIN autores a
 -- Consulta de verificacion de la vista de reporte:
 SELECT * FROM vista_reporte_producciones;
 ```
-**EVIDENCIA
+EVIDENCIA
 <img width="1880" height="971" alt="image" src="https://github.com/user-attachments/assets/b4a622b9-5d28-49c1-998f-f1afc25b51fe" />
 
 ## 2. VISTA DE SEGURIDAD (Omite columnas sensibles + control de permisos)
@@ -65,7 +65,7 @@ SELECT id, nombre, correo, tipo_usuario FROM vista_usuarios_segura;
 
 RESET ROLE;
 ```
-**Evidencia
+Evidencia
 <img width="1403" height="410" alt="image" src="https://github.com/user-attachments/assets/ea48f370-eb1e-40f0-95ee-ea8bb4d75ffe" />
 
 **3. VISTA CON INTENTO DE UPDATE Y ANALISIS DEL GESTOR
@@ -86,8 +86,8 @@ SET titulo = 'Nuevo Titulo Prueba'
 WHERE id_produccion = 1;
 ```
 <img width="1588" height="517" alt="image" src="https://github.com/user-attachments/assets/283f16a4-2811-4bb5-a9fa-6c88ff09f49a" />
-/*
-DOCUMENTACION SOBRE ACTUALIZABILIDAD EN POSTGRESQL:
+
+*DOCUMENTACION SOBRE ACTUALIZABILIDAD EN POSTGRESQL:
 - ¿La acepta PostgreSQL como actualizable?
   No. PostgreSQL rechaza el UPDATE con el error:
   ERROR: cannot update view "vista_resumen_resenias"
@@ -100,4 +100,4 @@ DOCUMENTACION SOBRE ACTUALIZABILIDAD EN POSTGRESQL:
   INTERSECT, EXCEPT). Al combinar JOIN, GROUP BY y agregaciones, cada fila
   representa un resumen agrupado sin correspondencia univoca con una fila
   editable de 'producciones', por lo que requeriria un trigger INSTEAD OF UPDATE.
-*/
+  
