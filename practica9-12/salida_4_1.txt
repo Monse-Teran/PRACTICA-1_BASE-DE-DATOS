@@ -1,0 +1,35 @@
+UPDATE 21
+UPDATE 3
+ id_grupo | codigo_asignatura | numero_grupo | inscritos_columna | inscritos_reales 
+----------+-------------------+--------------+-------------------+------------------
+(0 rows)
+
+CREATE FUNCTION
+DROP TRIGGER
+CREATE TRIGGER
+INSERT 0 1
+ id_grupo | codigo_asignatura | numero_grupo | inscritos_columna | inscritos_reales 
+----------+-------------------+--------------+-------------------+------------------
+(0 rows)
+
+UPDATE 1
+ id_grupo | codigo_asignatura | numero_grupo | inscritos_columna | inscritos_reales 
+----------+-------------------+--------------+-------------------+------------------
+(0 rows)
+
+DELETE 1
+ id_grupo | codigo_asignatura | numero_grupo | inscritos_columna | inscritos_reales 
+----------+-------------------+--------------+-------------------+------------------
+(0 rows)
+
+ id_grupo | codigo_asignatura | numero_grupo | inscritos 
+----------+-------------------+--------------+-----------
+        1 | CS101             | A            |         2
+       10 | MA101             | A            |         2
+(2 rows)
+
+DELETE 1
+ id_grupo | codigo_asignatura | numero_grupo | inscritos_columna | inscritos_reales 
+----------+-------------------+--------------+-------------------+------------------
+(0 rows)
+
